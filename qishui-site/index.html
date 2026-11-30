@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="下载汽水自动连播安卓安装包，查看视频教程和设置截图。">
+  <title>汽水自动连播 · 下载与教程</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, "Microsoft YaHei", "PingFang SC", sans-serif;
+      color: #172b26;
+      background: #f3f6f2;
+      line-height: 1.6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main, footer { width: min(900px, calc(100% - 32px)); margin-inline: auto; }
+    main { padding: clamp(24px, 5vw, 60px) 0 48px; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.15; letter-spacing: -.035em; }
+    h2 { font-size: 1.55rem; line-height: 1.25; margin-bottom: 16px; }
+    h3 { font-size: 1rem; }
+    a { color: #0b614e; text-underline-offset: .22em; }
+    a:focus-visible { outline: 3px solid #287d69; outline-offset: 4px; }
+    .hero {
+      padding: clamp(24px, 6vw, 48px);
+      border-radius: 26px;
+      background: linear-gradient(115deg, #e1f1e5, #eef7e8);
+      border: 1px solid #cfdfd2;
+    }
+    .hero p { margin-top: 12px; color: #466054; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 24px; }
+    .button { padding: 11px 19px; border-radius: 11px; background: #0b614e; color: #fff; font-weight: 700; text-decoration: none; }
+    .button:hover { background: #084a3c; }
+    section { margin-top: 36px; }
+    .video-grid, .image-grid { display: grid; gap: 14px; }
+    .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .image-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card { min-width: 0; overflow: hidden; border-radius: 16px; border: 1px solid #dce5dc; background: #fff; }
+    video { display: block; width: 100%; height: clamp(250px, 45vw, 390px); background: #14231e; }
+    .image-link { display: block; padding: 8px; background: #edf2eb; }
+    .image-link:focus-visible { outline-offset: -4px; }
+    .image-link img { display: block; width: 100%; height: 145px; object-fit: contain; }
+    .card-caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 11px 14px; }
+    footer { padding-bottom: 24px; text-align: center; font-size: .88rem; }
+    @media (max-width: 560px) {
+      .video-grid, .image-grid { grid-template-columns: 1fr; }
+      .image-link img { height: 175px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <h1>汽水自动连播</h1>
+      <p>安卓安装包 · 34.2 MB</p>
+      <div class="hero-actions">
+        <a class="button" href="files/qishui-auto.apk" download="汽水自动连播.apk">下载 APK</a>
+        <a href="#tutorials">查看教程</a>
+      </div>
+    </header>
+
+    <section id="tutorials" aria-labelledby="video-title">
+      <h2 id="video-title">视频教程</h2>
+      <div class="video-grid">
+        <article class="card">
+          <video controls playsinline preload="none" poster="files/tutorial-1.jpg" aria-labelledby="tutorial-1-title">
+            <source src="files/tutorial-1.mp4" type="video/mp4">
+          </video>
+          <div class="card-caption">
+            <h3 id="tutorial-1-title">教程一 · 0:32</h3>
+            <a href="files/tutorial-1.mp4" download aria-label="下载教程一视频">下载视频</a>
+          </div>
+        </article>
+        <article class="card">
+          <video controls playsinline preload="none" poster="files/tutorial-2.jpg" aria-labelledby="tutorial-2-title">
+            <source src="files/tutorial-2.mp4" type="video/mp4">
+          </video>
+          <div class="card-caption">
+            <h3 id="tutorial-2-title">教程二 · 1:03</h3>
+            <a href="files/tutorial-2.mp4" download aria-label="下载教程二视频">下载视频</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="image-title">
+      <h2 id="image-title">图文教程</h2>
+      <div class="image-grid">
+        <article class="card">
+          <a class="image-link" href="files/settings-steps.jpg" aria-label="查看设置步骤原图"><img src="files/settings-steps.jpg" alt="设置步骤说明" loading="lazy" width="1290" height="508"></a>
+          <div class="card-caption">
+            <h3>设置步骤</h3>
+            <a href="files/settings-steps.jpg" download aria-label="下载设置步骤图">下载图片</a>
+          </div>
+        </article>
+        <article class="card">
+          <a class="image-link" href="files/settings-detail.jpg" aria-label="查看详细步骤原图"><img src="files/settings-detail.jpg" alt="设置流程及部分小米机型的入口说明" loading="lazy" width="1290" height="754"></a>
+          <div class="card-caption">
+            <h3>详细步骤</h3>
+            <a href="files/settings-detail.jpg" download aria-label="下载详细步骤图">下载图片</a>
+          </div>
+        </article>
+        <article class="card">
+          <a class="image-link" href="files/accessibility.jpg" aria-label="查看无障碍页面原图"><img src="files/accessibility.jpg" alt="无障碍设置中已下载的应用列表" loading="lazy" width="1440" height="3200"></a>
+          <div class="card-caption">
+            <h3>无障碍页面</h3>
+            <a href="files/accessibility.jpg" download aria-label="下载无障碍页面截图">下载图片</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- ICP_FOOTER -->
+</body>
+</html>

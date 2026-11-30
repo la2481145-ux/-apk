@@ -1,0 +1,14 @@
+# 打包产物
+qishui-site.zip
+
+# 根目录下的原始素材与重复文件（站点实际使用 qishui-site/files/ 内的版本）
+/*.mp4
+/*.jpg
+/*.apk.*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
